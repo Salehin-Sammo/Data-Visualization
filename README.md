@@ -10,7 +10,7 @@ Three pages of interactive D3.js charts about who moves to Australia and who mov
 
 **[Map and bar chart](https://salehin-sammo.github.io/Data-Visualization/).** Point at a state and a bar chart shows migration into it from 18 countries. The circles are the capital cities, sized by their own migration.
 
-**[Flow chart and ring charts](https://salehin-sammo.github.io/Data-Visualization/sankey.html).** The bands show net migration between states. Point at one of three bands to open a ring chart for the capital cities. New South Wales to Queensland shows natural increase, South Australia to Victoria shows internal migration and Victoria to Queensland shows overseas migration. A button switches the page to a second set of colours.
+**[Flow chart and ring charts](https://salehin-sammo.github.io/Data-Visualization/sankey.html).** The bands show net migration between states. Point at one of three bands to open a ring chart for the capital cities. If nothing appears the first time, move off the band and back on. New South Wales to Queensland shows natural increase, South Australia to Victoria shows internal migration and Victoria to Queensland shows overseas migration. A button switches the page to a second set of colours.
 
 ![Coloured bands of different widths joining the states, the widest running from New South Wales and Victoria to Queensland](docs/flow.png)
 
